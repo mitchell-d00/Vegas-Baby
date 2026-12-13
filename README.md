@@ -2,6 +2,8 @@
 
 # Vegas Baby
 
+**[Play in your browser](https://mitchell-d00.github.io/Vegas-Baby/)**
+
 A casino floor in a single HTML file. Walk up to any of nine tables and play
 with play money: blackjack, Texas Hold'em, roulette, craps, baccarat, video
 poker, Three Card Poker, slots and keno. Every game uses real casino rules,
@@ -14,10 +16,6 @@ Because it is one HTML file it also runs offline once saved.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 Your bankroll, stats and settings are saved in the browser.
 
